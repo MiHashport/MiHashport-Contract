@@ -1,0 +1,27 @@
+# Rust / Cargo
+/target
+**/*.rs.bk
+Cargo.lock.bak
+
+# Soroban / Stellar CLI
+.soroban/
+*.wasm.bak
+test_snapshots/
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Env
+.env
+.env.local
+
+# Agent scratch files — never commit these
+IMPLEMENTATION.md
+NOTES.md
+TODO.md
+*.plan.md
+.claude/
+notes/
