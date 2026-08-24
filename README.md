@@ -156,3 +156,7 @@ stellar contract deploy \
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+## Code of Conduct
+
+See [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
